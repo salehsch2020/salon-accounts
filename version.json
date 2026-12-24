@@ -1,12 +1,12 @@
 {
-  "version": "1.4.0",
-  "notes": "تحديثات سريعة صغيرة الحجم بدون إعادة تثبيت",
-  "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.4.0/SalonAccounts-Setup-1.4.0.exe",
+  "version": "1.4.1",
+  "notes": "لون أخضر للجهاز الرئيسي ولون برتقالي للجهاز الفرعي",
+  "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.4.1/SalonAccounts-Setup-1.4.1.exe",
   "light": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "electron": "33.2.1",
-    "sha256": "675b9ea2913647112591775a340974fd43044d9d1ac6b4c389e41d89fdb11a67",
-    "sig": "F32/cXHa1cOYf0BnEgmri9xXi29KYra8mSfhywvaQHB0Nn0ZuJsqd3LNmeQ37drrAw/e4YRudo2CtoRivdM4Dg==",
-    "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.4.0/SalonAccounts-Update-1.4.0.bin"
+    "sha256": "09b43a2b9ed92de31537eeaf4acbd4aa8889b50db59ff3b8ed745cd689943059",
+    "sig": "hKBQOrXMD3fz1qp6bJkaLC+VMDCfuY0rMXg93pR2Jkzj99P1d+qtIfr15o1CZarvTTNPtkh/Ni/j4fvyH7gxDQ==",
+    "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.4.1/SalonAccounts-Update-1.4.1.bin"
   }
 }
