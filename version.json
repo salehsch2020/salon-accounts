@@ -1,12 +1,12 @@
 {
-  "version": "1.5.0",
-  "notes": "إقفال السنة المالية والأرشيف، والإقرارات الضريبية والزكاة التقديرية",
-  "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.5.0/SalonAccounts-Setup-1.5.0.exe",
+  "version": "1.5.1",
+  "notes": "زر إدخال رقم التسجيل متاح دائماً لتجديد التفعيل أو تحويله إلى دائم، وتاريخ انتهاء التفعيل يظهر كما أُصدر",
+  "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.5.1/SalonAccounts-Setup-1.5.1.exe",
   "light": {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "electron": "33.2.1",
-    "sha256": "7c56d92dee92a276dfb4c9260a3b06e6304c100b61bba0af2e82193fe861ffb7",
-    "sig": "7GZs4AMLBzT+Mfm55GWrXXCURglPWjA+ZBFFz0F1pVN/kM0ZD72wY7mH1RFEKu/f3Y342IV1hKi54NDm3VgYCg==",
-    "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.5.0/SalonAccounts-Update-1.5.0.bin"
+    "sha256": "31899a94b14021e6786e97fd7d64f95181652f57f6a104fdbec8b189c0c3c7d1",
+    "sig": "ge4Jc2SFKe6H9coimMl1g0bet/249BuAoqrdTsmv9ex7N6IyRTeiRdFiMDQgxpEk7fKGiVzu2q1vUGsSgrfHDQ==",
+    "url": "https://github.com/salehsch2020/salon-accounts/releases/download/v1.5.1/SalonAccounts-Update-1.5.1.bin"
   }
 }
